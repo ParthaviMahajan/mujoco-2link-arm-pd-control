@@ -34,6 +34,7 @@ Kp = 200, Kd = 20 was unstable: the arm oscillated and did not settle.
 - Overshoot was lowest for Kp = 100, Kd = 10. Raising Kp to 200 while keeping Kd = 10 gave back more overshoot, because damping did not increase along with stiffness.
 - The instability at Kd = 20 is probably related to the discrete 2 ms control step, but I have not confirmed this.
 - Both joints peak at the same time, because the shoulder's motion disturbs the elbow (the two links are coupled).
+- Forward kinematics (own formula) checked against MuJoCo's tip position over 13 poses, including negative and large angles: maximum error about 2e-16 m.
 
 ## Not done
-Forward-kinematics validation against MuJoCo, a moving target trajectory, and an integral term to remove the steady-state error.
+Sine-wave tracking with RMSE, moving target trajectory, and an integral term to remove the steady-state error.
